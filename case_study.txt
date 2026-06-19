@@ -1,0 +1,20 @@
+Title: Sales Analysis - Case 51
+
+Objective:
+This case study focuses on the domain of Sales Analysis, aiming to provide in-depth analytical insights into the operational and strategic aspects of business decisions. The dataset comprises transactional and contextual information across multiple dimensions such as customer demographics, product types, regional segmentation, pricing, and logistics data. Students are expected to create interactive dashboards using this dataset to uncover hidden patterns and correlations that could drive better decision-making processes.
+
+The primary objective of this case study is to allow students to explore the impact of variables like quantity sold, unit pricing, discounts, returns, and regional preferences on key business metrics such as sales, revenue, and customer satisfaction. It simulates real-world business scenarios to develop skills in identifying trends, spotting anomalies, and correlating different factors through visual analytics tools such as Tableau or Power BI.
+
+This hands-on exercise also helps learners practice data transformation and aggregation to generate meaningful KPIs. Participants will be able to apply techniques like DAX (in Power BI) or calculated fields (in Tableau) to derive performance indicators.
+
+Charts:
+- Bar Chart: Quantity Sold by Region
+- Line Chart: Sales Trend over Time
+- Pie Chart: Sales Distribution by Category
+- Scatter Plot: Unit Price vs Quantity
+
+Measures:
+- Total Sales = SUM(Quantity * Unit Price)
+- Average Discount = AVERAGE(Discount)
+- Return Rate = COUNT(Returned='Yes') / COUNT(ID)
+- Profit = (Unit Price * Quantity) * (1 - Discount)
